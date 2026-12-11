@@ -1,0 +1,13 @@
+# Logs and databases
+*.log
+*.sqlite
+*.sql~
+.DS_Store
+Thumbs.db
+
+# Node modules (for freeCodeCamp tests)
+.freeCodeCamp/node_modules/
+npm-debug.log*
+
+# Environment specific
+.env
