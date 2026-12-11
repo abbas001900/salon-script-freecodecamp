@@ -9,5 +9,5 @@ sudo service postgresql start
 chmod +x salon.sh
 
 # Create the salon database and tables from the SQL file.
-psql --username=freecodecamp --dbname=postgres -f schema.sql
+psql --username=freecodecamp --dbname=postgres -f salon.sql
 echo -e "\nTables created"
